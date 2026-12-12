@@ -51,9 +51,19 @@ The dataset contains:
 - Validation images and annotations.
 - Testing images and annotations.
 
-### Dataset Structure
+### Dataset 
+from inference_sdk import InferenceHTTPClient, InferenceConfiguration
 
-```text
+CLIENT = InferenceHTTPClient(
+    api_url="https://serverless.roboflow.com",
+    api_key="1mI2lRZSilTqtWJpvF24"
+).configure(InferenceConfiguration(
+    api_key_transport="header"  # header-based auth (inference v1.5.0+)
+))
+
+result = CLIENT.infer("YOUR_IMAGE.jpg", model_id="north-american-mushrooms/3")
+
+### Dataset Structure 
 Mushroom-Dataset/
 │
 ├── train/
