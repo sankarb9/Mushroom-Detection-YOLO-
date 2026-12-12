@@ -63,23 +63,6 @@ CLIENT = InferenceHTTPClient(
 
 result = CLIENT.infer("YOUR_IMAGE.jpg", model_id="north-american-mushrooms/3")
 
-### Dataset Structure 
-Mushroom-Dataset/
-│
-├── train/
-│   ├── images/
-│   └── labels/
-│
-├── valid/
-│   ├── images/
-│   └── labels/
-│
-├── test/
-│   ├── images/
-│   └── labels/
-│
-└── data.yaml
-```
 
 ### Dataset Summary
 
